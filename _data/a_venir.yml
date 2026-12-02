@@ -1,0 +1,11 @@
+# Tests en cours, affichés sur la page d’accueil après les articles publiés.
+#
+# Pour annoncer un test, enlève les # devant les trois lignes du bloc
+# et envoie la photo dans assets/images/a-venir/ (format horizontal 3:2).
+# Le jour où le test est publié, remets les # ou supprime le bloc.
+#
+# Règle : n’annonce un test que quand l’article est déjà lancé.
+
+# - titre: "Samsung Galaxy Z Fold8 Ultra"
+#   etiquette: Test longue durée
+#   vignette: /assets/images/a-venir/fold8-ultra.jpg

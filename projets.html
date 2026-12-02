@@ -1,0 +1,22 @@
+---
+layout: default
+title: Projets
+permalink: /projets/
+---
+<section class="bandeau bandeau-projets">
+  <h1>Projets</h1>
+  <p>Recherche utilisateur, audits UX et structuration de l’information, réalisés pendant mes études.</p>
+</section>
+
+{% assign projets = site.projets | sort: "ordre", "last" %}
+<section class="grille" aria-label="Projets">
+  {% for projet in projets %}
+  <a class="tuile" href="{{ projet.url | relative_url }}">
+    {% if projet.vignette %}<span class="tuile-image"><img src="{{ projet.vignette | relative_url }}" alt="" loading="{% if forloop.index > 2 %}lazy{% else %}eager{% endif %}"></span>{% else %}<span class="tuile-image tuile-sans-image" aria-hidden="true"><span class="tuile-numero">{% if forloop.index < 10 %}0{% endif %}{{ forloop.index }}</span></span>{% endif %}
+    <span class="tuile-texte">
+      {% if projet.etiquette %}<span class="tuile-etiquette">{{ projet.etiquette }}</span>{% endif %}
+      <span class="tuile-titre">{{ projet.titre_court | default: projet.title | replace: " :", " :" | replace: " ?", " ?" | replace: " !", " !" | replace: " ;", " ;" | replace: "« ", "« " | replace: " »", " »" }}</span>
+    </span>
+  </a>
+  {% endfor %}
+</section>
