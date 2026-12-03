@@ -10,7 +10,7 @@ Je teste les appareils, achetés par mes soins, et j’indique le contexte de ch
 
 Formée à l’UX avant mon Master 2 Information-Communication & Culture Numérique, je regarde la façon dont un téléphone ou un logiciel se laisse comprendre : ce qui est évident sans explication, ce qu’il faut aller chercher dans les réglages, les choix d’interface qui facilitent l’usage ou qui, au contraire, ajoutent de la friction.
 
-Dans le cadre de mon Master 2, je recherche actuellement un stage de quatre mois dans les domaines de la tech, de l'analyse des usages numériques, de la rédaction ou de la documentation produit.
+Dans le cadre de mon Master 2, je recherche actuellement un stage de 18 à 24 semaines, à partir du 29 mars 2027, dans les domaines de la tech, de l'analyse des usages numériques, de la rédaction ou de la documentation produit.
 Je suis également ouverte aux opportunités de piges en tests de smartphones et articles tech.
 
 Basée à Toulouse, je peux travailler à distance et me déplacer.
