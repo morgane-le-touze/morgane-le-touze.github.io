@@ -123,7 +123,7 @@ Deux ans après sa sortie, le Snapdragon 8 Gen 2 offre encore une expérience fl
 
 Avec sa batterie de 5 500 mAh, le Meizu 21 Note tient sans difficulté une journée complète dans notre usage, et peut aller au-delà selon l’intensité des sessions. Pendant le test, l’écran était réglé en 144 Hz fixe, la luminosité laissée en automatique et la connexion assurée principalement en Wi-Fi. Dans ces conditions, nous avons généralement observé 6 à 7 heures d’écran allumé.
 
-Notre exemplaire comptait 256 cycles de charge au moment des mesures. Flyme n’indique cependant aucun pourcentage de santé ni de capacité restante de la batterie : impossible donc de déterminer précisément dans quelle mesure son usage antérieur influençait encore son autonomie.
+Notre exemplaire comptait 256 cycles de charge au moment des mesures. C’est précisément ce qui rend ces chiffres utiles : les tests réalisés au lancement portent généralement sur des appareils neufs, alors qu’un acheteur d’occasion récupère une batterie déjà usée, avec un historique qu’il ne connaît pas davantage que nous. Flyme n’indique aucun pourcentage de santé ni de capacité restante. Nos mesures ne permettent donc pas d’isoler l’effet de l’usure, mais elles montrent ce que ce smartphone, acheté d’occasion deux ans après sa commercialisation, offre encore au quotidien.
 
 Le test PCMark Work 3.0 Battery Life, lui aussi réalisé en 144 Hz fixe avec la luminosité automatique et en Wi-Fi, a tenu 8 h 05 entre 80 % et 20 % de batterie, conformément au protocole de l’application.
 
