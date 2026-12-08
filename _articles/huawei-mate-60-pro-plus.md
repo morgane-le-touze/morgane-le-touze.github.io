@@ -22,8 +22,8 @@ Réduire ce Huawei à ses contraintes serait pourtant passer à côté de ses qu
 >
 > - **Modèle** : Huawei Mate 60 Pro+ (ALN-AL10), 16 Go / 1 To, version destinée au marché chinois, coloris Light Gold
 > - **Achat** : d’occasion, 410 € (434,19 € avec frais et livraison), en octobre 2026
-> - **Batterie** : état de santé affiché à 100 %
-> - **Recharge** : chargeur Huawei 88 W et câble 6 A d’origine
+> - **Batterie** : état de santé affiché à 100 %, compteur de 111 à 113 cycles selon DevCheck (via EasyAbroad, donnée non vérifiée dans HarmonyOS)
+> - **Recharge** : chargeur Huawei 88 W à prise chinoise, utilisé avec un adaptateur de prise passif, et câble 6 A d'origine
 > - **Logiciel** : HarmonyOS 7, mis à jour vers 7.0.0.111 SP10 pendant l’essai
 > - **Usage** : environ trois semaines de possession, SIM Orange ; mesures réalisées les 4 et 5 novembre 2026
 {: .encadre}
@@ -310,7 +310,7 @@ Au quotidien, la question des performances se pose donc moins en termes de puiss
 
 ### Autonomie : une consommation très dépendante de l'usage
 
-Le Mate 60 Pro+ dispose d'une batterie de 5 000 mAh, dont l'état de santé était affiché à 100 % sur notre exemplaire d'occasion.
+Le Mate 60 Pro+ dispose d’une batterie de 5 000 mAh, dont l’état de santé était affiché à 100 % sur notre exemplaire d’occasion. Selon son vendeur, l’appareil avait peu servi. DevCheck, exécuté via EasyAbroad, indiquait un compteur de cycles de charge qui est passé de 111 à 113 au cours de notre essai. Comme pour les benchmarks, cette donnée provient de l’environnement de compatibilité Android. Si le compteur évolue bien au fil de l’utilisation, nous n’avons pas pu le vérifier directement dans HarmonyOS.
 
 En veille, le téléphone a consommé environ 20 % de batterie par jour, passant d'environ 100 % à 20 % en quatre jours. Le Wi-Fi était actif, les notifications autorisées et l'Always-On Display configuré pour s'afficher ponctuellement. La consommation varie au cours de cette période, durant laquelle les notifications sollicitent régulièrement l'affichage.
 
@@ -352,7 +352,7 @@ Mais une information manquait lors de notre mesure. GSMArena indique une recharg
 
 D'après le manuel, ce mode s'active en maintenant le doigt au centre de l'écran pendant l'animation de recharge, ou depuis la notification correspondante. Il devient automatique après avoir été utilisé lors de trois des cinq dernières recharges.
 
-Nous ignorions l'existence de ce mode au moment de notre mesure, et le téléphone avait déjà été expédié lorsque nous l'avons découvert. Les 64 minutes correspondent donc à la recharge obtenue sans activation du mode Turbo, et non au temps de recharge minimal que le Mate 60 Pro+ est capable d'atteindre. La puissance effectivement absorbée n'a pas non plus été mesurée.
+Nous ignorions l’existence de ce mode au moment de notre mesure et n’avions plus le téléphone entre les mains lorsque nous l’avons découvert. Les 64 minutes correspondent donc à la recharge obtenue sans activation du mode Turbo, et non au temps de recharge minimal que le Mate 60 Pro+ est capable d'atteindre. La puissance effectivement absorbée n'a pas non plus été mesurée.
 
 Le Huawei dispose également d'une recharge sans fil annoncée à 50 W et d'une recharge sans fil inversée à 20 W selon GSMArena. Nous n'avons pas testé ces deux fonctionnalités.
 
