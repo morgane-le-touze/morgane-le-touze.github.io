@@ -310,7 +310,7 @@ Au quotidien, la question des performances se pose donc moins en termes de puiss
 
 ### Autonomie : une consommation très dépendante de l'usage
 
-Le Mate 60 Pro+ dispose d’une batterie de 5 000 mAh, dont l’état de santé était affiché à 100 % sur notre exemplaire d’occasion. Selon son vendeur, l’appareil avait peu servi. DevCheck, exécuté via EasyAbroad, indiquait un compteur de cycles de charge qui est passé de 111 à 113 au cours de notre essai. Comme pour les benchmarks, cette donnée provient de l’environnement de compatibilité Android. Si le compteur évolue bien au fil de l’utilisation, nous n’avons pas pu le vérifier directement dans HarmonyOS.
+Le Mate 60 Pro+ dispose d’une batterie de 5 000 mAh, dont l’état de santé était affiché à 100 % sur notre exemplaire d’occasion. Selon son vendeur, l’appareil avait peu servi. DevCheck, exécuté via EasyAbroad, indiquait un compteur de cycles de charge qui est passé de 111 à 113 au cours de notre essai. Comme pour les benchmarks, cette donnée provient de l’environnement de compatibilité Android. Le compteur évolue bien au fil de l'utilisation, mais nous n'avons pas pu vérifier sa valeur directement dans HarmonyOS.
 
 En veille, le téléphone a consommé environ 20 % de batterie par jour, passant d'environ 100 % à 20 % en quatre jours. Le Wi-Fi était actif, les notifications autorisées et l'Always-On Display configuré pour s'afficher ponctuellement. La consommation varie au cours de cette période, durant laquelle les notifications sollicitent régulièrement l'affichage.
 
