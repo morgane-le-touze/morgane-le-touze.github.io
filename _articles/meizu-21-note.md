@@ -208,7 +208,7 @@ Les vibrations sont en revanche réussies. Le moteur linéaire produit des impul
 
 Les microphones se sont montrés efficaces dans un environnement bruyant. Lors d’enregistrements réalisés à proximité d’une climatisation très audible, le bruit ambiant a été fortement atténué, aussi bien dans l’enregistreur vocal qu’en vidéo. La voix ressort légèrement compressée, mais reste claire et intelligible.
 
-## Conclusion du test
+## Verdict
 
 Le Meizu 21 Note peut servir de smartphone principal en France, mais pas avec la même transparence qu’un modèle conçu pour notre marché. Une fois Flyme configuré, l’essentiel fonctionne : les applications courantes s’installent, les performances sont largement suffisantes, l’autonomie est solide et l’écran constitue l’un de ses principaux atouts. Hormis sa compatibilité réseau incomplète, le matériel n’est pas ce qui limite le plus l’expérience.
 
