@@ -7,6 +7,8 @@ vignette: /assets/images/huawei-mate-60-pro-plus/vignette.jpg
 ordre: 0
 ---
 
+[Aller directement au verdict ↓](#verdict)
+
 Écran OLED LTPO de 6,82 pouces à 120 Hz, processeur Kirin 9000S, système photo XMAGE, recharge rapide à 88 W et, sur notre exemplaire, 16 Go de mémoire vive pour 1 To de stockage. Trois ans après sa sortie, cette fiche technique a encore de quoi séduire.
 
 ![Le Huawei Mate 60 Pro+ Light Gold vu de dos, posé contre un mur à côté d'un pot de fleurs au crochet](/assets/images/huawei-mate-60-pro-plus/huawei-dos.jpg)
