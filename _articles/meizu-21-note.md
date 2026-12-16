@@ -7,6 +7,8 @@ vignette: /assets/images/meizu-21-note/vignette.jpg
 ordre: 1
 ---
 
+[Aller directement au verdict ↓](#verdict)
+
 Le Meizu 21 Note appartient à cette seconde catégorie. Sorti en Chine en mai 2024, il nous intéressait pour une raison simple : découvrir, deux ans plus tard, ce que propose au quotidien un smartphone resté hors du marché français, et voir si son origine chinoise le rend vraiment difficile à utiliser chez nous. Sur le papier, rien d’inquiétant : Snapdragon 8 Gen 2, 16 Go de mémoire vive, écran LTPO à 144 Hz et batterie de 5 500 mAh. Il tourne sous Android et Meizu permet même d’activer les services Google depuis les paramètres.
 
 ![Le Meizu 21 Note blanc tenu en main, vu de dos](/assets/images/meizu-21-note/meizu-dos.jpg)
