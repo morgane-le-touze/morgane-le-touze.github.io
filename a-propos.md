@@ -13,4 +13,5 @@ Formée à l’UX avant mon Master 2 Information-Communication & Culture Numéri
 Dans le cadre de mon Master 2, je recherche actuellement un stage de 18 à 24 semaines, à partir du 29 mars 2027, dans les domaines de la tech, de l'analyse des usages numériques, de la rédaction ou de la documentation produit.
 Je suis également ouverte aux opportunités de piges en tests de smartphones et articles tech.
 
-Basée à Toulouse, je peux travailler à distance et me déplacer.
+Basée à Toulouse, je suis prête à m’installer en région parisienne pour la durée du stage. Pour les piges, je peux travailler à distance.
+Pour me contacter : [letouze.morgane.mlt@gmail.com](mailto:letouze.morgane.mlt@gmail.com)
