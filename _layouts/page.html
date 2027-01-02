@@ -1,0 +1,11 @@
+---
+layout: default
+---
+<article class="article">
+  <header class="bandeau bandeau-article">
+    <h1>{{ page.title | replace: " :", " :" | replace: " ?", " ?" | replace: " !", " !" | replace: " ;", " ;" | replace: "« ", "« " | replace: " »", " »" }}</h1>
+  </header>
+  <div class="prose">
+    {{ content | replace: " :", " :" | replace: " ?", " ?" | replace: " !", " !" | replace: " ;", " ;" | replace: "« ", "« " | replace: " »", " »" }}
+  </div>
+</article>

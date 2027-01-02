@@ -1,0 +1,60 @@
+<details class="sommaire sommaire-replie" id="sommaire" hidden>
+  <summary>Sommaire</summary>
+  <ol class="sommaire-liste"></ol>
+</details>
+<nav class="sommaire sommaire-fixe" aria-label="Sommaire de l’article" hidden>
+  <p class="sommaire-titre">Sommaire</p>
+  <ol class="sommaire-liste"></ol>
+</nav>
+<a class="retour-sommaire" href="#sommaire" hidden>↑ Sommaire</a>
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+  var titres = document.querySelectorAll('.prose h2');
+  if (titres.length < 3) return;
+
+  var listes = document.querySelectorAll('.sommaire-liste');
+  var liens = [];
+
+  titres.forEach(function (h2, i) {
+    if (!h2.id) h2.id = 'section-' + (i + 1);
+    var complet = h2.textContent.trim();
+    var court = complet.split(/\s:\s/)[0];
+    listes.forEach(function (liste) {
+      var li = document.createElement('li');
+      var a = document.createElement('a');
+      a.href = '#' + h2.id;
+      a.textContent = court;
+      if (court !== complet) a.title = complet;
+      li.appendChild(a);
+      liste.appendChild(li);
+      liens.push({ a: a, id: h2.id });
+    });
+  });
+
+  var replie = document.querySelector('.sommaire-replie');
+  var fixe = document.querySelector('.sommaire-fixe');
+  var retour = document.querySelector('.retour-sommaire');
+  replie.hidden = false;
+  fixe.hidden = false;
+
+  if ('IntersectionObserver' in window) {
+    var observateur = new IntersectionObserver(function (entrees) {
+      entrees.forEach(function (e) {
+        if (!e.isIntersecting) return;
+        liens.forEach(function (l) {
+          if (l.id === e.target.id) l.a.setAttribute('aria-current', 'true');
+          else l.a.removeAttribute('aria-current');
+        });
+      });
+    }, { rootMargin: '0px 0px -70% 0px' });
+    titres.forEach(function (h2) { observateur.observe(h2); });
+
+    new IntersectionObserver(function (entrees) {
+      var e = entrees[0];
+      retour.hidden = e.isIntersecting || e.boundingClientRect.top > 0;
+    }).observe(replie);
+  }
+
+  retour.addEventListener('click', function () { replie.open = true; });
+});
+</script>
